@@ -1,0 +1,5 @@
+{
+  "name": "MZK Enterprises - AC Service & Repair Katihar",
+  "description": "Professional AC repair and service in Katihar, Bihar. Same day doorstep service for Window and Split ACs.",
+  "requestFramePermissions": ["geolocation"]
+}
